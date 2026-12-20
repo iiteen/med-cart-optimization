@@ -1,0 +1,124 @@
+{
+	"websites": [
+		{
+			"name": "Tata 1mg",
+			"fees": [
+				{ "name": "delivery", "fee": 49, "freeFrom": 299 },
+				{ "name": "handling", "fee": 12 }
+			],
+			"discounts": [
+				{ "name": "FLAT10", "type": "percent", "value": 10, "minOrder": 3000, "maxDiscount": 5000, "extra":true },
+				{ "name": "FLAT8", "type": "percent", "value": 8, "minOrder": 1500, "maxDiscount": 5000, "extra":true},
+				{ "name": "FLAT5", "type": "percent", "value": 5, "minOrder": 800, "maxDiscount": 5000, "extra":true}
+
+			],
+			"medicines": [
+				{ "name": "NutroPsora", "packs": [ { "size": 10, "price": 320.07 } ] },
+				{ "name": "Folitrax 7.5mg", "packs": [ { "size": 5, "price": 98.67 }, { "size": 10, "price": 197.35, "defaultDiscount": 5} ], "eligibleFor": ["FLAT5", "FLAT8", "FLAT10"]   },
+				{ "name": "Pan 40 tablet", "packs": [ { "size": 15, "price": 192.8, "defaultDiscount":10 } ], "eligibleFor": ["FLAT5", "FLAT8", "FLAT10"]   },
+				{ "name": "Pantakind tablet", "packs": [ { "size": 15, "price": 87.38, "defaultDiscount":12 } ], "eligibleFor": ["FLAT5", "FLAT8", "FLAT10"]  },
+				{ "name": "Halox ES", "packs": [ { "size": 30, "price": 350 } ], "eligibleFor": ["FLAT5", "FLAT8", "FLAT10"]  },
+				{ "name": "Calpsor C", "packs": [ { "size": 30, "price": 735.07, "defaultDiscount":4 } ], "eligibleFor": ["FLAT5", "FLAT8", "FLAT10"]  },
+				{ "name": "Pasitrex C", "packs": [ { "size": 15, "price": 540, "defaultDiscount":5 } ], "eligibleFor": ["FLAT5", "FLAT8", "FLAT10"]  },
+				{ "name": "Moiz mm", "packs": [ { "size": 150, "price": 521, "defaultDiscount":8 } ] }
+			]
+		},
+		{
+			"name": "Clinikally",
+			"fees": [
+				{ "name": "delivery", "fee": 80, "freeFrom": 600 }
+			],
+			"discounts": [
+				{ "name": "CLK200", "type": "flat", "value": 200, "minOrder": 3499, "maxDiscount": 200 }
+			],
+			"medicines": [
+				{ "name": "Calpsor C", "packs": [ { "size": 30, "price": 735, "defaultDiscount":21 } ], "eligibleFor": ["CLK200"] },
+				{ "name": "Moiz mm", "packs": [ { "size": 150, "price": 475, "defaultDiscount":11 } ], "eligibleFor": ["CLK200"] }
+			]
+		},
+		{
+			"name": "Netmeds",
+			"wallet": { "percent": 100, "max": 73.32 },
+			"fees": [
+				{ "name": "delivery1", "fee": 30, "freeFrom": 250 },
+				{ "name": "delivery2", "fee": 29, "freeFrom": 500 },
+				{ "name": "platform", "fee": 11}
+			],
+			"discounts": [
+				{ "name": "EXTRA5", "type": "percent", "value": 5, "minOrder": 500, "extra":true  },
+				{ "name": "EXTRA7", "type": "percent", "value": 7, "minOrder": 800, "extra":true  },
+				{ "name": "EXTRA10", "type": "percent", "value": 10, "minOrder": 1200, "extra":true  }
+			],
+			"medicines": [
+				{ "name": "NutroPsora","packs": [ { "size": 10, "price": 320.07, "defaultDiscount":11 } ], "eligibleFor": ["EXTRA5", "EXTRA7", "EXTRA10"]},
+				{ "name": "Folitrax 7.5mg", "packs": [ { "size": 5, "price": 98.67, "defaultDiscount":11 } ], "eligibleFor": ["EXTRA5", "EXTRA7", "EXTRA10"]},
+				{ "name": "Pan 40mg", "packs": [ { "size": 20, "price": 257.05, "defaultDiscount":11 } ], "eligibleFor": ["EXTRA5", "EXTRA7", "EXTRA10"]},
+				{ "name": "Pezover 40mg tablet", "packs": [ { "size": 15, "price": 100, "defaultDiscount":40 } ], "eligibleFor": ["EXTRA5", "EXTRA7", "EXTRA10"]},
+				{ "name": "Halox ES", "packs": [ { "size": 30, "price": 318.75, "defaultDiscount":11 } ], "eligibleFor": ["EXTRA5", "EXTRA7", "EXTRA10"]},
+				{ "name": "Calpsor C", "packs": [ { "size": 30, "price": 735.07, "defaultDiscount":11 } ], "eligibleFor": ["EXTRA5", "EXTRA7", "EXTRA10"]},
+				{ "name": "Pasitrex C", "packs": [ { "size": 15, "price": 540, "defaultDiscount":11 } ], "eligibleFor": ["EXTRA5", "EXTRA7", "EXTRA10"]}
+			]
+		},
+		{
+			"name": "Plazza",
+			"fees": [
+				{ "name": "delivery", "fee": 29, "freeFrom": 0 },
+				{ "name": "small cart", "fee": 29, "freeFrom": 99 }
+			],
+			"discounts": [
+				{ "name": "GUARANTEED5", "type": "percent", "value": 5, "minOrder": 349, "extra":false },
+				{ "name": "GUARANTEED10", "type": "percent", "value": 10, "minOrder": 499, "extra":false },
+				{ "name": "GUARANTEED15", "type": "percent", "value": 15, "minOrder": 799, "extra":false },
+				{ "name": "GUARANTEED20", "type": "percent", "value": 20, "minOrder": 999, "extra":false }
+			],
+			"medicines": [
+				{ "name": "Pan 40 tablet", "packs": [ { "size": 20, "price": 257.05, "defaultDiscount":4 }]},
+				{ "name": "Pantakind tablet", "packs": [ { "size": 15, "price": 87.38, "defaultDiscount":4 }], "eligibleFor": ["GUARANTEED5", "GUARANTEED10", "GUARANTEED15", "GUARANTEED20"] },
+				{ "name": "Halox ES", "packs": [ { "size": 30, "price": 350, "defaultDiscount":4 } ], "eligibleFor": ["GUARANTEED5", "GUARANTEED10", "GUARANTEED15", "GUARANTEED20"] },
+				{ "name": "Calpsor C", "packs": [ { "size": 30, "price": 735.07, "defaultDiscount":4 } ], "eligibleFor": ["GUARANTEED5", "GUARANTEED10", "GUARANTEED15", "GUARANTEED20"] },
+				{ "name": "Pasitrex C", "packs": [ { "size": 15, "price": 540, "defaultDiscount":4 } ], "eligibleFor": ["GUARANTEED5", "GUARANTEED10", "GUARANTEED15", "GUARANTEED20"] },
+				{ "name": "Moiz mm", "packs": [ { "size": 150, "price": 521, "defaultDiscount":11 } ]}
+			]
+		},
+		{
+			"name": "PharmEasy",
+			"wallet": { "percent": 5, "max": 500 },
+			"fees": [
+				{ "name": "delivery1", "fee": 10, "freeFrom": 1000, "checkOn": "beforeDiscount" },
+				{ "name": "delivery2", "fee": 75, "freeFrom": 500, "checkOn": "beforeDiscount" },
+				{ "name": "delivery3", "fee": 24, "freeFrom": 300, "checkOn": "beforeDiscount" },
+				{ "name": "delivery4", "fee": 40, "freeFrom": 100, "checkOn": "beforeDiscount" },
+				{ "name": "platform", "fee": 13 }
+			],
+			"discounts": [
+				{ "name": "SAVE12", "type": "percent", "value": 11, "minOrder": 0, "extra":false },
+				{ "name": "SAVE14", "type": "percent", "value": 14, "minOrder": 500, "extra":false },
+				{ "name": "SAVE21", "type": "percent", "value": 21, "minOrder": 1000, "extra":false },
+				{ "name": "SAVE22", "type": "percent", "value": 22, "minOrder": 1500, "extra":false }
+			],
+			"medicines": [
+				{ "name": "Folitrax 7.5mg", "packs": [ { "size": 5, "price": 98.67 } ], "eligibleFor": ["SAVE12", "SAVE14", "SAVE21", "SAVE22"]},
+				{ "name": "Pan 40 tablet", "packs": [ { "size": 15, "price": 192.80 } ], "eligibleFor": ["SAVE12", "SAVE14", "SAVE21", "SAVE22"]},
+				{ "name": "Pancooly 40Mg", "packs": [ { "size": 15, "price": 168.94 } ], "eligibleFor": ["SAVE12", "SAVE14", "SAVE21", "SAVE22"]},
+				{ "name": "Halox ES", "packs": [ { "size": 30, "price": 350 } ], "eligibleFor": ["SAVE12", "SAVE14", "SAVE21", "SAVE22"]},
+				{ "name": "Calpsor C", "packs": [ { "size": 30, "price": 735.07 } ], "eligibleFor": ["SAVE12", "SAVE14", "SAVE21", "SAVE22"]},
+				{ "name": "Pasitrex C", "packs": [ { "size": 15, "price": 540 } ], "eligibleFor": ["SAVE12", "SAVE14", "SAVE21", "SAVE22"]}
+			]
+		}
+	],
+	"wants": [
+		{ "medicine": "NutroPsora", "quantity": 20 },
+		{ "medicine": "Folitrax 7.5mg", "quantity": 10 },
+		{ "medicine": "Pan 40mg", "quantity": 10,
+			"alternatives": [ 
+				{ "medicine": "Pan 40 tablet", "quantity": 10 }, 
+				{ "medicine": "Pantakind tablet", "quantity": 10 }, 
+				{ "medicine": "Pezover 40mg tablet", "quantity": 10 },
+				{ "medicine": "Pancooly 40Mg", "quantity": 10 }
+			]
+		},
+		{ "medicine": "Halox ES", "quantity": 30 },
+		{ "medicine": "Calpsor C", "quantity": 30, "alternatives": [ { "medicine": "Pasitrex C", "quantity": 30 }] },
+		{ "medicine": "Moiz mm", "quantity": 150 }
+	]
+}

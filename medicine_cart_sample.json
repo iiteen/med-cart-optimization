@@ -1,0 +1,67 @@
+// Reference only: comments are not valid JSON. Copy, delete the // lines, then run.
+// Money in rupees. Bill order: items, default discount, discount, wallet, fees.
+{
+	"websites": [
+		{
+			"name": "SiteA",
+			// Wallet: up to percent % of the value after discounts, at most max.
+			"wallet": { "percent": 10, "max": 30 },
+			// freeFrom: fee is waived at this value, checked after discounts by default.
+			// checkOn "beforeDiscount": checked on the items instead.
+			"fees": [
+				{ "name": "delivery", "fee": 40, "freeFrom": 500 },
+				{ "name": "handling", "fee": 15, "freeFrom": 400, "checkOn": "beforeDiscount" }
+			],
+			// One discount per website, the cheapest one. minOrder counts the eligible items after their default discount.
+			// percent, extra true (the default): added to the default discount.
+			// percent, extra false: replaces the default discount of the medicines it covers.
+			// flat: off the whole cart, once the eligible items reach minOrder.
+			"discounts": [
+				{ "name": "EXTRA5", "type": "percent", "value": 5, "extra": true, "minOrder": 300, "maxDiscount": 100 },
+				{ "name": "FLAT50", "type": "flat", "value": 50, "minOrder": 300 }
+			],
+			"medicines": [
+				{
+					"name": "Paracetamol",
+					// Percent always taken off the price, for every pack.
+					"defaultDiscount": 10,
+					"packs": [ { "size": 10, "price": 25 }, { "size": 15, "price": 36.5 } ],
+					// Discounts this medicine counts for.
+					"eligibleFor": ["EXTRA5", "FLAT50"]
+				},
+				{
+					"name": "Vitamin C",
+					"defaultDiscount": 10,
+					// A pack can have its own default discount.
+					"packs": [ { "size": 30, "price": 210 }, { "size": 60, "price": 420, "defaultDiscount": 20 } ],
+					"eligibleFor": ["EXTRA5"]
+				},
+				{ "name": "Crocin", "packs": [ { "size": 10, "price": 30 } ] }
+			]
+		},
+		{
+			"name": "SiteB",
+			"wallet": { "percent": 5, "max": 100 },
+			"fees": [
+				{ "name": "delivery", "fee": 30, "freeFrom": 400 },
+				// No freeFrom: always charged (0 would mean always free).
+				{ "name": "packing", "fee": 5 }
+			],
+			"discounts": [
+				// Not extra: 20% on every medicine it covers, instead of their default discount.
+				{ "name": "NEW20", "type": "percent", "value": 20, "extra": false, "maxDiscount": 60 }
+			],
+			"medicines": [
+				{ "name": "Paracetamol", "defaultDiscount": 5, "packs": [ { "size": 10, "price": 15 } ], "eligibleFor": ["NEW20"] },
+				{ "name": "Vitamin C", "defaultDiscount": 5, "packs": [ { "size": 30, "price": 300 } ], "eligibleFor": ["NEW20"] },
+				{ "name": "Dolo", "defaultDiscount": 10, "packs": [ { "size": 15, "price": 28 } ], "eligibleFor": ["NEW20"] }
+			]
+		}
+	],
+	"wants": [
+		{ "medicine": "Paracetamol", "quantity": 60 },
+		{ "medicine": "Vitamin C", "quantity": 60 },
+		// Alternatives: exactly one is bought.
+		{ "medicine": "Crocin", "quantity": 20, "alternatives": [ { "medicine": "Dolo", "quantity": 15 } ] }
+	]
+}
