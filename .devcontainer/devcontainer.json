@@ -1,0 +1,12 @@
+{
+  "name": "Medicine Cart C++",
+  "image": "mcr.microsoft.com/devcontainers/cpp:1-ubuntu-24.04",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools"
+      ]
+    }
+  },
+  "postCreateCommand": "mkdir -p build && g++ -std=c++17 -O2 src/medicine_cart.cpp -o build/medicine_cart && g++ -std=c++17 -O2 tests/medicine_cart_test.cpp -o build/medicine_cart_test"
+}
